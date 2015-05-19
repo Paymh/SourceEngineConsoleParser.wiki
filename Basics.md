@@ -17,3 +17,6 @@ Start the exe with AutoSpec as a command line argument, and ingame type parser_a
    
 ### How to use SmileyBinder
 Same as above but replace with SmileyBinder in the arguments and ingame type, parser_shittalk_enabled. You will get a confirmation message in the in-game console. It will then smiley bind every kill you get. Enjoy..
+
+# Notes   
+The base program does automatically update your autoexec (it only appends never overwrites) with the required commands to make itself work. It should never corrupt your autoexec, but just in-case make a backup of it. You have been warned.
