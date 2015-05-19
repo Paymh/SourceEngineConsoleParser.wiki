@@ -6,6 +6,7 @@ This repository provides an easily extensible Source Engine console parser capab
 2.  An auto-spectate extension (Extensions\AutoSpec.cs) that will automatically send you spectate when the console outputs spec; useful for pugs where spec is called and you don't want to play medic
 3. A silly extension that smiley binds every time you get a frag (Extensions\SmileyBinder.cs)
 4. A dynamic hud switcher (Extensions\HudSwitcher.cs) which can be used for various uses such as using a different hud per class (including a different hud crosshair), changing between a spectator hud and a normal hud and whatever else.   
+   
 These extensions are aimed towards Team Fortress 2, but any Source Engine game will work such as Counter-Strike Global Offensive, Left 4 Dead etc and just scrape the surface of what is possible. I'll let you figure out some interesting uses for this, I've gotta keep some secrets :+1: 
 
 # Usage   
