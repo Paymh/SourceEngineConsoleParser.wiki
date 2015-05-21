@@ -1,1 +1,1 @@
-Welcome to the SourceEngineConsoleParser wiki!
+Check the sidebar for other pages of wiki.
