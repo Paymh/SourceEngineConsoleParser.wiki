@@ -1,0 +1,1 @@
+Key values that can be used when setting up the config directly relate to the key names available for use in the Source Engine. Standard keys such as 0-9, A-Z, F1-F12 can be referenced as such, for more specific keys such as the Numpad, Control, Alt etc. Check the official Valve documentation [here] (https://developer.valvesoftware.com/wiki/Bind).
